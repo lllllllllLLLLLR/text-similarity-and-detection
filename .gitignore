@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.pt
+*.pth
+*.h5
+*.log
+*.tmp
+.DS_Store
+.venv/
+data/raw/
+# large datasets / archives
+*.zip
+enwiki-*.txt
+texts/
+processed/
+final_dataset_v1/
+cleaned_dataset.csv
+cleared_data.csv
