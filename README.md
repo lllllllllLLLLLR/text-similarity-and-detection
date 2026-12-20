@@ -1,9 +1,8 @@
-# NLP Final Projects — Sentence Similarity & AI Text Detection
+# Sentence similarity and AI-generated text detection
 
-Lab notebooks, assignments and two final projects for the M1 *Hands-on NLP*
-course (2025-26).
+Two team projects explore how to compare sentences and how to identify generated text. The first treats meaning as a similarity problem, while the second tests whether text features can distinguish human and model outputs.
 
-## Highlights
+## What’s inside
 
 - **Core labs** (`lab/`): tokenization / word-embedding prep, text
   classification pipeline, and a todo notebook covering n-grams, TF-IDF and
@@ -48,8 +47,6 @@ ai-detection/
 
 ## Notes
 
-- Coursework / lab exercises and group final projects for the Hands-on NLP
-  M1 course.
 - Large datasets (`enwiki-50k_100d.txt`, `cleaned_dataset.csv`,
   `cleared_data.csv`, `final_dataset_v1.zip`, `texts/`) are excluded; the
   notebooks reference them locally but they are not redistributed here.
