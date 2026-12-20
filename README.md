@@ -2,6 +2,10 @@
 
 Two team projects explore how to compare sentences and how to identify generated text. The first treats meaning as a similarity problem, while the second tests whether text features can distinguish human and model outputs.
 
+## Checking cosine distances
+
+The last analysis cell in [data processing](final-pj/1.Data-Processing.ipynb) converts numeric strings, counts invalid values and includes both endpoints of the cosine distance range. Missing and out-of-range entries remain unclassified. Near-identical vectors alone cannot establish who wrote a passage.
+
 ## What’s inside
 
 - **Core labs** (`lab/`): tokenization / word-embedding prep, text
