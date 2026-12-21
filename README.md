@@ -1,6 +1,16 @@
-# Sentence similarity and AI-generated text detection
+# Sentence Similarity and Generated Text Detection
 
 Two team projects explore how to compare sentences and how to identify generated text. The first treats meaning as a similarity problem, while the second tests whether text features can distinguish human and model outputs.
+
+[Inspect the distance analysis](final-pj/1.Data-Processing.ipynb) · [Project index](https://github.com/lllllllllLLLLLR/lllllllllLLLLLR#projects-by-research-area) · Jan – Feb 2026 source files · GitHub, Oct 2026
+
+![Cosine distance → Text pair → Vector encoding → Cosine distance → Check outliers](docs/figures/method.svg)
+
+## What to check
+
+Two proportional vectors can have zero cosine distance despite different magnitudes. The cleaning step records invalid distances separately. A distance alone cannot establish authorship.
+
+Start with the numeric conversion in the linked notebook. Check invalid values before estimating a distribution.
 
 ## Checking cosine distances
 
